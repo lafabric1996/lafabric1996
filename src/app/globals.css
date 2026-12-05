@@ -1,17 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #faf8f5;
   --foreground: #0a0a0a;
-  /* Accent monochrome. Les jetons restent nommés "wood" par héritage, mais
-     l'interface ne porte plus de couleur : elle vient des photos et du rouge
-     du logo. */
+  /* Les accents noirs portent les noms historiques de la palette « wood ». */
   --wood: #0a0a0a;
   --wood-light: #d4d0cb;
   --wood-dark: #0a0a0a;
   --muted: #6b6560;
   --border: #e8e2da;
-  --surface: #faf9f7;
+  --surface: #f3eee5;
 }
 
 @theme inline {

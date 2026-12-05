@@ -81,7 +81,7 @@ export function Header() {
       className={cn(
         "fixed inset-x-0 top-0 z-[9999] transition-all duration-300",
         isOpen
-          ? "bg-[#FAF8F5]"
+          ? "bg-background"
           : isScrolled
             ? "border-b border-border/60 bg-background/95 backdrop-blur-md"
             : "bg-transparent",
@@ -203,7 +203,7 @@ export function Header() {
         inert={!isOpen}
         onClick={(event) => { if ((event.target as HTMLElement).closest("a")) setIsOpen(false); }}
         className={cn(
-          "fixed inset-0 z-[9999] overflow-y-auto bg-[#FAF8F5] transition-opacity duration-500 2xl:hidden",
+          "fixed inset-0 z-[9999] overflow-y-auto bg-background transition-opacity duration-500 2xl:hidden",
           isOpen
             ? "pointer-events-auto opacity-100"
             : "pointer-events-none opacity-0",
