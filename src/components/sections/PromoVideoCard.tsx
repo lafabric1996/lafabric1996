@@ -172,7 +172,7 @@ export function PromoVideoCard({
           />
 
           <span className="absolute inset-0 flex items-center justify-center" aria-hidden="true">
-            <span className="flex h-[68px] w-[68px] items-center justify-center rounded-full bg-white pl-1 text-foreground shadow-[0_4px_20px_rgba(0,0,0,0.15)] transition-transform duration-500 ease-out group-hover:scale-[1.05] sm:h-[76px] sm:w-[76px]">
+            <span className="flex h-[68px] w-[68px] items-center justify-center rounded-full bg-background pl-1 text-foreground shadow-[0_4px_20px_rgba(0,0,0,0.15)] transition-transform duration-500 ease-out group-hover:scale-[1.05] sm:h-[76px] sm:w-[76px]">
               <PlayIcon className="h-7 w-7 sm:h-8 sm:w-8" />
             </span>
           </span>

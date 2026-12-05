@@ -34,7 +34,7 @@ export async function TwoTrades() {
         <AnimatedReveal>
           <Link
             href="/realisations"
-            className="group flex h-full flex-col border border-border bg-background transition-colors duration-300 hover:border-foreground"
+            className="group flex h-full flex-col border border-border bg-surface transition-colors duration-300 hover:border-foreground"
           >
             <div className="relative aspect-[4/3] overflow-hidden bg-surface">
               <RealisationImage
@@ -59,7 +59,7 @@ export async function TwoTrades() {
         </AnimatedReveal>
 
         <AnimatedReveal delay={120}>
-          <div className="flex h-full flex-col border border-border bg-background">
+          <div className="flex h-full flex-col border border-border bg-surface">
             <div className="relative aspect-[4/3] overflow-hidden bg-surface">
               {pair ? (
                 <BeforeAfterSlider

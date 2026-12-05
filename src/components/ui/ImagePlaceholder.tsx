@@ -41,7 +41,7 @@ export function ImagePlaceholder({
             : "items-center",
         )}
       >
-        <div className="border border-foreground/10 bg-white/60 px-6 py-3 backdrop-blur-sm">
+        <div className="border border-foreground/10 bg-background/80 px-6 py-3 backdrop-blur-sm">
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-muted">
             {label}
           </p>
