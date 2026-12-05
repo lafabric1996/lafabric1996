@@ -17,7 +17,10 @@ export function MoveNotice() {
           aria-label={t("mapLabel", { address: WORKSHOP_ADDRESS.streetAddress })}
           className="inline-flex items-center gap-1.5 py-0.5 text-xs font-semibold underline underline-offset-4 hover:decoration-transparent lg:text-sm"
         >
-          {WORKSHOP_ADDRESS.streetAddress} <span aria-hidden="true">↗</span>
+          {WORKSHOP_ADDRESS.streetAddress}
+          <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.4">
+            <path d="M2.5 9.5 9 3M3.5 3H9v5.5" />
+          </svg>
         </a>
       </Container>
     </aside>
