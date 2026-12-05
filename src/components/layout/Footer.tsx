@@ -1,3 +1,4 @@
+import { WorkshopAddress } from "@/components/ui/WorkshopAddress";
 import { PHONE_MAIN_HREF, PHONE_REFACING_HREF } from "@/lib/phone";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
@@ -92,7 +93,7 @@ export function Footer() {
               {tFooter("coordinates")}
             </h3>
             <div className="mt-6 space-y-2 text-sm leading-relaxed text-white/60">
-              <p>{tContact("info.addressValue")}</p>
+              <p><WorkshopAddress /></p>
               <p><a className="hover:text-white" href={PHONE_REFACING_HREF} data-service="resurfacage">{tContact("info.phoneResurfacingValue")}</a></p>
               <p>
                 <a

@@ -2,11 +2,11 @@
   "metadata": {
     "siteName": "La Fab'ric 1996",
     "defaultTitle": "Cabinetmaking in the Laurentians | La Fab’ric 1996",
-    "defaultDescription": "Architectural cabinetmaking in Val-Morin: custom kitchens and built-in furniture for substantial residential projects. Cabinet refacing expertise.",
+    "defaultDescription": "Architectural cabinetmaking in Val-David: custom kitchens and built-in furniture for substantial residential projects. Cabinet refacing expertise.",
     "titleSuffix": "Custom Cabinetmaking",
     "home": {
       "title": "Cabinetmaking in the Laurentians",
-      "description": "Architectural cabinetmaking in Val-Morin: custom kitchens and built-in furniture for substantial residential projects. Cabinet refacing expertise."
+      "description": "Architectural cabinetmaking in Val-David: custom kitchens and built-in furniture for substantial residential projects. Cabinet refacing expertise."
     },
     "realisations": {
       "title": "Custom Cabinetmaking Projects",
@@ -18,20 +18,20 @@
       "description": "Transform your kitchen while keeping suitable cabinet boxes. Explore our cabinet refacing expertise and request your estimate."
     },
     "cuisine": {
-      "title": "Custom Kitchen Cabinets in Val-Morin",
-      "description": "Kitchen cabinets designed and built to measure in our Val-Morin workshop. Planning, materials, storage and installation with La Fab’ric."
+      "title": "Custom Kitchen Cabinets in Val-David",
+      "description": "Kitchen cabinets designed and built to measure in our Val-David workshop. Planning, materials, storage and installation with La Fab’ric."
     },
     "mobilierIntegre": {
       "title": "Custom Built-in Furniture",
-      "description": "Built-in shelving, desks and storage designed for your space. Discover custom cabinetmaking by La Fab’ric in Val-Morin, in the Laurentians."
+      "description": "Built-in shelving, desks and storage designed for your space. Discover custom cabinetmaking by La Fab’ric in Val-David, in the Laurentians."
     },
     "services": {
       "title": "Cabinetmaking & Refacing",
       "description": "Custom kitchens, architectural cabinetmaking, built-in furniture and cabinet refacing. A team based in the Laurentians."
     },
     "aPropos": {
-      "title": "Our Val-Morin Workshop Since 1996",
-      "description": "Meet La Fab’ric, a family cabinetmaking business in Val-Morin since 1996. Over 30 years of experience in custom cabinetry and refacing."
+      "title": "Our Cabinetmaking Workshop in Val-David",
+      "description": "Meet La Fab’ric, a family cabinetmaking business founded in 1996 and now based in Val-David. Custom cabinetry and cabinet refacing in the Laurentians."
     },
     "contact": {
       "title": "Contact",
@@ -39,7 +39,7 @@
     },
     "presse": {
       "title": "Press & Recognition",
-      "description": "The projects we build cabinetry for are published and award-winning. Press coverage for La Fab'ric 1996, Val-Morin, Quebec."
+      "description": "The projects we build cabinetry for are published and award-winning. Press coverage for La Fab'ric 1996, Val-David, Quebec."
     }
   },
   "nav": {
@@ -58,6 +58,11 @@
     "expertises": "Expertise",
     "contactUs": "Contact us →",
     "presse": "Press"
+  },
+  "moveNotice": {
+    "title": "La Fab’ric has moved to Val-David",
+    "description": "Visit our team at our new workshop and showroom, about 10 minutes from our former Val-Morin location.",
+    "mapLabel": "View {address} in Val-David on Google Maps"
   },
   "header": {
     "homeAriaLabel": "La Fab'ric 1996 — Home",
@@ -87,7 +92,7 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Woodworking & refacing · Val-Morin, Laurentians",
+      "eyebrow": "Woodworking & refacing · Val-David, Laurentians",
       "title": "Built in our own workshop since 1996",
       "subtitle": "Custom kitchens and built-in furniture for substantial residential projects. Plus cabinet refacing, to transform your kitchen without replacing everything.",
       "primaryCta": "Get a quote",
@@ -150,7 +155,7 @@
         },
         "build": {
           "title": "Fabrication",
-          "description": "Your furniture and cabinets are built to measure in our Val-Morin workshop."
+          "description": "Your furniture and cabinets are built to measure in our Val-David workshop."
         },
         "install": {
           "title": "Installation",
@@ -161,10 +166,10 @@
     "workshop": {
       "eyebrow": "The workshop",
       "title": "A family business, a single workshop",
-      "paragraph1": "Since 1996, La Fab'ric has designed and built custom work in Val-Morin, in the Laurentians.",
+      "paragraph1": "Our family has designed and built custom cabinetry in the Laurentians since 1996. Today, our workshop is in Val-David.",
       "paragraph2": "We design and build your cabinetry, then coordinate finishing and installation. Every stage matters, from the first sketch to the final adjustment.",
       "cta": "More about us",
-      "imageAlt": "La Fab'ric 1996 workshop in Val-Morin"
+      "imageAlt": "La Fab’ric’s former workshop in Val-Morin"
     },
     "testimonials": {
       "eyebrow": "Testimonials",
@@ -414,7 +419,7 @@
   "cuisinePage": {
     "eyebrow": "Kitchen",
     "title": "Custom kitchen cabinets",
-    "description": "A kitchen designed for your space and the way you use it, built in our Val-Morin workshop.",
+    "description": "A kitchen designed for your space and the way you use it, built in our Val-David workshop.",
     "ctaTitle": "Have a kitchen project in mind?",
     "ctaDescription": "Tell us about your space and expectations. We will guide you to the best solution.",
     "blocks": {
@@ -555,9 +560,8 @@
     },
     "info": {
       "title": "Contact Information",
-      "description": "You can also reach us directly using the details below.",
-      "address": "Address",
-      "addressValue": "5804 Boulevard Labelle, Val-Morin, QC J0T 2R0",
+      "description": "Our team has been at our new Val-David location since December 5, 2026. Give us a call to arrange a showroom visit or discuss your project.",
+      "address": "Workshop and showroom",
       "phone": "Phone",
       "phoneValue": "(819) 322-1041",
       "phoneResurfacingValue": "819 322-1041, ext. 2 — Refacing",

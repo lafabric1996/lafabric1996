@@ -79,7 +79,7 @@ export function Header() {
       ref={headerRef}
       onClick={(event) => { if ((event.target as HTMLElement).closest("a")) setIsOpen(false); }}
       className={cn(
-        "fixed inset-x-0 top-0 z-[9999] transition-all duration-300",
+        "relative transition-all duration-300",
         isOpen
           ? "bg-background"
           : isScrolled
