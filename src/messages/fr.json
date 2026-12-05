@@ -2,11 +2,11 @@
   "metadata": {
     "siteName": "La Fab'ric 1996",
     "defaultTitle": "Ébénisterie dans les Laurentides | La Fab’ric 1996",
-    "defaultDescription": "Ébénisterie architecturale à Val-Morin : cuisines sur mesure et mobilier intégré pour des projets résidentiels d’envergure. Expertise en resurfaçage d’armoires.",
+    "defaultDescription": "Ébénisterie architecturale à Val-David : cuisines sur mesure et mobilier intégré pour des projets résidentiels d’envergure. Expertise en resurfaçage d’armoires.",
     "titleSuffix": "Ébénisterie sur mesure",
     "home": {
       "title": "Ébénisterie dans les Laurentides",
-      "description": "Ébénisterie architecturale à Val-Morin : cuisines sur mesure et mobilier intégré pour des projets résidentiels d’envergure. Expertise en resurfaçage d’armoires."
+      "description": "Ébénisterie architecturale à Val-David : cuisines sur mesure et mobilier intégré pour des projets résidentiels d’envergure. Expertise en resurfaçage d’armoires."
     },
     "realisations": {
       "title": "Réalisations en ébénisterie sur mesure",
@@ -18,20 +18,20 @@
       "description": "Transformez votre cuisine en conservant les caissons adaptés au projet. Découvrez notre expertise en resurfaçage et demandez votre estimation."
     },
     "cuisine": {
-      "title": "Armoires de cuisine sur mesure à Val-Morin",
-      "description": "Des armoires de cuisine conçues et fabriquées sur mesure dans notre atelier de Val-Morin. Plans, matériaux, rangement et installation avec La Fab’ric."
+      "title": "Armoires de cuisine sur mesure à Val-David",
+      "description": "Des armoires de cuisine conçues et fabriquées sur mesure dans notre atelier de Val-David. Plans, matériaux, rangement et installation avec La Fab’ric."
     },
     "mobilierIntegre": {
       "title": "Mobilier intégré sur mesure",
-      "description": "Bibliothèques, bureaux et rangements intégrés adaptés à votre espace. Découvrez l’ébénisterie sur mesure de La Fab’ric, à Val-Morin dans les Laurentides."
+      "description": "Bibliothèques, bureaux et rangements intégrés adaptés à votre espace. Découvrez l’ébénisterie sur mesure de La Fab’ric, à Val-David dans les Laurentides."
     },
     "services": {
       "title": "Ébénisterie et resurfaçage",
       "description": "Cuisines sur mesure, ébénisterie architecturale, mobilier intégré et resurfaçage d’armoires. Une équipe établie dans les Laurentides."
     },
     "aPropos": {
-      "title": "Notre atelier à Val-Morin depuis 1996",
-      "description": "Découvrez La Fab’ric, entreprise familiale d’ébénisterie à Val-Morin depuis 1996. Plus de 30 ans de savoir-faire en mobilier sur mesure et resurfaçage."
+      "title": "Notre atelier d’ébénisterie à Val-David",
+      "description": "Découvrez La Fab’ric, ébénisterie familiale fondée en 1996 et aujourd’hui établie à Val-David. Mobilier sur mesure et resurfaçage d’armoires dans les Laurentides."
     },
     "contact": {
       "title": "Contact",
@@ -39,7 +39,7 @@
     },
     "presse": {
       "title": "Presse et reconnaissances",
-      "description": "Les projets dont nous avons fabriqué l'ébénisterie sont publiés et primés. Revue de presse de La Fab'ric 1996, Val-Morin."
+      "description": "Les projets dont nous avons fabriqué l'ébénisterie sont publiés et primés. Revue de presse de La Fab'ric 1996, Val-David."
     }
   },
   "nav": {
@@ -58,6 +58,11 @@
     "expertises": "Expertises",
     "contactUs": "Nous contacter →",
     "presse": "Presse"
+  },
+  "moveNotice": {
+    "title": "La Fab’ric a déménagé à Val-David",
+    "description": "Retrouvez notre équipe dans sa nouvelle usine et sa salle d’exposition, à environ 10 minutes de notre ancien atelier de Val-Morin.",
+    "mapLabel": "Voir le {address} à Val-David sur Google Maps"
   },
   "header": {
     "homeAriaLabel": "La Fab'ric 1996 — Accueil",
@@ -87,7 +92,7 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Ébénisterie et resurfaçage · Val-Morin, Laurentides",
+      "eyebrow": "Ébénisterie et resurfaçage · Val-David, Laurentides",
       "title": "Fabriqué dans notre atelier depuis 1996",
       "subtitle": "Cuisines sur mesure et mobilier intégré pour des projets résidentiels d’envergure, fabriqués dans notre atelier. Notre expertise en resurfaçage d’armoires vous permet aussi de transformer votre cuisine sans tout remplacer.",
       "primaryCta": "Obtenir une soumission",
@@ -150,7 +155,7 @@
         },
         "build": {
           "title": "Fabrication",
-          "description": "Vos meubles et armoires sont fabriqués sur mesure dans notre atelier de Val-Morin."
+          "description": "Vos meubles et armoires sont fabriqués sur mesure dans notre atelier de Val-David."
         },
         "install": {
           "title": "Installation",
@@ -161,10 +166,10 @@
     "workshop": {
       "eyebrow": "L'atelier",
       "title": "Une entreprise familiale, un seul atelier",
-      "paragraph1": "Depuis 1996, La Fab'ric conçoit et fabrique sur mesure à Val-Morin, dans les Laurentides.",
+      "paragraph1": "Depuis 1996, notre famille conçoit et fabrique du mobilier sur mesure dans les Laurentides. Aujourd’hui, notre atelier est installé à Val-David.",
       "paragraph2": "Nous concevons et fabriquons vos aménagements, puis coordonnons la finition et l’installation. Chaque étape compte, du premier croquis au dernier ajustement.",
       "cta": "En savoir plus sur nous",
-      "imageAlt": "L'atelier de La Fab'ric 1996 à Val-Morin"
+      "imageAlt": "L’ancien atelier de La Fab’ric à Val-Morin"
     },
     "testimonials": {
       "eyebrow": "Témoignages",
@@ -414,7 +419,7 @@
   "cuisinePage": {
     "eyebrow": "Cuisine",
     "title": "Armoires de cuisine sur mesure",
-    "description": "Une cuisine pensée pour votre espace et votre façon de l’utiliser, fabriquée dans notre atelier de Val-Morin.",
+    "description": "Une cuisine pensée pour votre espace et votre façon de l’utiliser, fabriquée dans notre atelier de Val-David.",
     "ctaTitle": "Un projet de cuisine en tête ?",
     "ctaDescription": "Parlez-nous de votre espace et de vos attentes. Nous vous guiderons vers la meilleure solution.",
     "blocks": {
@@ -555,9 +560,8 @@
     },
     "info": {
       "title": "Coordonnées",
-      "description": "Vous pouvez aussi nous joindre directement avec les coordonnées ci-dessous.",
-      "address": "Adresse",
-      "addressValue": "5804 Boulevard Labelle, Val-Morin, QC J0T 2R0",
+      "description": "Depuis le 5 décembre 2026, notre équipe vous accueille à Val-David. Appelez-nous pour visiter la nouvelle salle d’exposition ou discuter de votre projet.",
+      "address": "Usine et salle d’exposition",
       "phone": "Téléphone",
       "phoneValue": "(819) 322-1041",
       "phoneResurfacingValue": "819 322-1041, poste 2 — Resurfaçage",

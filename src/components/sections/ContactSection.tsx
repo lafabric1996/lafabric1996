@@ -5,6 +5,7 @@ import { AnimatedReveal } from "@/components/ui/AnimatedReveal";
 import { Section } from "@/components/ui/Section";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import type { ContactService } from "@/lib/analytics";
+import { WorkshopAddress } from "@/components/ui/WorkshopAddress";
 import { PHONE_MAIN_HREF, PHONE_REFACING_HREF } from "@/lib/phone";
 
 type ContactSectionProps = {
@@ -51,7 +52,7 @@ export async function ContactSection({
                   {t("info.address")}
                 </p>
                 <p className="mt-2 text-sm text-muted">
-                  {t("info.addressValue")}
+                  <WorkshopAddress />
                 </p>
               </div>
 

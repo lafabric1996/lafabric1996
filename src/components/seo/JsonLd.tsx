@@ -1,6 +1,6 @@
 import { PHONE_MAIN_NUMBER, PHONE_REFACING_NUMBER } from "@/lib/phone";
 import { serviceAreas } from "@/lib/service-areas";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, WORKSHOP_ADDRESS } from "@/lib/site";
 import { getLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 
@@ -34,11 +34,7 @@ export async function JsonLd() {
     image: `${SITE_URL}/images/hero-atelier-20261024.jpg`,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "5804 Boulevard Labelle",
-      addressLocality: "Val-Morin",
-      addressRegion: "QC",
-      postalCode: "J0T 2R0",
-      addressCountry: "CA",
+      ...WORKSHOP_ADDRESS,
     },
     /* Lundi au vendredi, 8h à 17h, fermé de midi à 13h. */
     openingHoursSpecification: [

@@ -3,6 +3,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Footer } from "@/components/layout/Footer";
+import { MoveNotice } from "@/components/layout/MoveNotice";
 import { Header } from "@/components/layout/Header";
 import { AnalyticsConsent } from "@/components/seo/AnalyticsConsent";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -55,7 +56,10 @@ export default async function LocaleLayout({
       <body className="flex min-h-full flex-col bg-background font-sans text-foreground antialiased">
         <NextIntlClientProvider messages={messages}>
           <JsonLd />
-          <Header />
+          <MoveNotice />
+          <div className="sticky top-0 z-[9999] h-0 shrink-0">
+            <Header />
+          </div>
           <main className="flex-1">{children}</main>
           <Footer />
           <AnalyticsConsent />
