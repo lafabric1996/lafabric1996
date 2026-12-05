@@ -35,7 +35,7 @@ export function AnalyticsConsent() {
     return () => document.removeEventListener("click", onClick);
   }, []);
   return <>
-    {consent === null ? <aside aria-label={t("settings")} className="fixed bottom-0 inset-x-0 z-[10001] border-t border-border bg-white p-5 shadow-lg">
+    {consent === null ? <aside aria-label={t("settings")} className="fixed bottom-0 inset-x-0 z-[10001] border-t border-border bg-background p-5 shadow-lg">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-center">
         <p className="flex-1 text-sm text-foreground">{t("text")}</p>
         <button type="button" onClick={() => choose("declined")} className="border px-5 py-3 text-sm">{t("decline")}</button>
