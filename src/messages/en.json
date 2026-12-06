@@ -61,7 +61,7 @@
   },
   "moveNotice": {
     "title": "La Fab’ric has moved to Val-David",
-    "description": "Visit our team at our new workshop and showroom, about 10 minutes from our former Val-Morin location.",
+    "description": "Our workshop and offices have moved from Val-Morin to Val-David. Our showroom is under construction.",
     "mapLabel": "View {address} in Val-David on Google Maps"
   },
   "header": {
@@ -560,8 +560,8 @@
     },
     "info": {
       "title": "Contact Information",
-      "description": "Our team has been at our new Val-David location since December 5, 2026. Give us a call to arrange a showroom visit or discuss your project.",
-      "address": "Workshop and showroom",
+      "description": "Our workshop and offices are now in Val-David. Our showroom is under construction. Call us to discuss your project.",
+      "address": "Workshop and offices",
       "phone": "Phone",
       "phoneValue": "(819) 322-1041",
       "phoneResurfacingValue": "819 322-1041, ext. 2 — Refacing",

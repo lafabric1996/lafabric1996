@@ -14,12 +14,19 @@ export function ContactForm({ defaultService }: { defaultService?: ContactServic
   const search = useSearchParams();
   const requestId = useRef<string | null>(null);
   const trackedRequest = useRef<string | null>(null);
+  const submittedSuccessfully = useRef(false);
   const selectedService = defaultService ?? search.get("service") ?? null;
   const [state, formAction, pending] = useActionState(
-    async (previous: ContactFormState, data: FormData) => {
+    async (previous: ContactFormState, data: FormData): Promise<ContactFormState> => {
       requestId.current ??= crypto.randomUUID();
       data.set("requestId", requestId.current);
-      const result = await sendContactMessage(previous, data);
+      let result: ContactFormState;
+      try {
+        result = await sendContactMessage(previous, data);
+      } catch {
+        return { status: "error", errorKey: "serverError" };
+      }
+      submittedSuccessfully.current = result.status === "success";
       if (result.status === "success" && result.requestId && trackedRequest.current !== result.requestId) {
         trackedRequest.current = result.requestId;
         trackContactEvent("generate_lead", data.get("service") === "resurfacage" ? "resurfacage" : "ebenisterie");
@@ -30,7 +37,14 @@ export function ContactForm({ defaultService }: { defaultService?: ContactServic
   );
 
   return (
-    <form className="space-y-6" action={formAction}>
+    <form
+      className="space-y-6"
+      action={formAction}
+      onReset={(event) => {
+        // React also resets uncontrolled fields when the action returns a validation or delivery error.
+        if (!submittedSuccessfully.current) event.preventDefault();
+      }}
+    >
       <input type="hidden" name="projectReference" value={search.get("projet") ?? ""} />
       <div aria-hidden="true" className="hidden">
         <label htmlFor="website">Website</label>

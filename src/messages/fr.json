@@ -61,7 +61,7 @@
   },
   "moveNotice": {
     "title": "La Fab’ric a déménagé à Val-David",
-    "description": "Retrouvez notre équipe dans sa nouvelle usine et sa salle d’exposition, à environ 10 minutes de notre ancien atelier de Val-Morin.",
+    "description": "Notre usine et nos bureaux ont quitté Val-Morin pour Val-David. Notre salle d’exposition est en construction.",
     "mapLabel": "Voir le {address} à Val-David sur Google Maps"
   },
   "header": {
@@ -560,8 +560,8 @@
     },
     "info": {
       "title": "Coordonnées",
-      "description": "Depuis le 5 décembre 2026, notre équipe vous accueille à Val-David. Appelez-nous pour visiter la nouvelle salle d’exposition ou discuter de votre projet.",
-      "address": "Usine et salle d’exposition",
+      "description": "Notre usine et nos bureaux sont maintenant à Val-David. Notre salle d’exposition est en construction. Appelez-nous pour discuter de votre projet.",
+      "address": "Usine et bureaux",
       "phone": "Téléphone",
       "phoneValue": "(819) 322-1041",
       "phoneResurfacingValue": "819 322-1041, poste 2 — Resurfaçage",
